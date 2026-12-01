@@ -1,0 +1,8 @@
+# scan artefacts
+.work/
+*.json
+*.md.tmp
+
+# python
+__pycache__/
+*.pyc
