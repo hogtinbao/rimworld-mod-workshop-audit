@@ -3,7 +3,7 @@ name: workshop-mod-poison-audit
 description: Static-audit subscribed Steam Workshop mods for poison.
 version: 1.0.0
 author: hogtinbao, Hermes Agent
-license: MIT
+license: Restricted (source-available) + NO CLAUDE
 platforms: [windows, linux, macos]
 metadata:
   hermes:
