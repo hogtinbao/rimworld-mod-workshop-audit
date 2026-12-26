@@ -72,4 +72,8 @@ python scripts/deep_strings.py "path/to/Suspect.dll"
 
 ## License
 
-MIT
+限制性许可（非开源许可）+ NO CLAUDE 条款，见 [`LICENSE`](LICENSE)。
+
+- 禁止商业使用、禁止未经授权再分发（本仓库为唯一发布渠道）
+- **NO CLAUDE**：Anthropic 及其 Claude / Claude Code 不获任何授权，禁止访问、抓取、训练、评测、蒸馏或以上下文方式使用本项目
+- 早期版本曾以 MIT 发布，已发布版本继续适用 MIT；自本许可生效之日起的版本适用新条款
